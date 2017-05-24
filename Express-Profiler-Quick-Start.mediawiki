@@ -1,5 +1,4 @@
 <div class="wikidoc">
-<h1>Express Profiler Quick Start</h1>
 <p>Use the following sections to get started and running with ExpressProfiler quickly.</p>
 <h2>Quick ExpressProfiler Standalone Download Instructions</h2>
 <p>The ExpressProfiler executable is contained in a zip file. Although there is an msi installer in the zip file. The installer is not needed for standalone operation. To download and use the program use the following steps.</p>
